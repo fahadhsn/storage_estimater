@@ -1,5 +1,4 @@
-# Storage Estimator
-
+## STORAGE ESTIMATER
 This Python program estimates how much space particular number of files will occupy and how much time will it take to upload them.
 
 ## How to run
