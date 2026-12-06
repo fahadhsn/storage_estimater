@@ -9,7 +9,7 @@ transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
-print("Approx. total storage (GB):", total_gb)
+print("Approx. total storage (GB):", round(total_gb,2))
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 
